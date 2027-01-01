@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sameer3079.github.io/sm-enterprises/sitemap-index.xml
+Sitemap: https://sm-enterprises.lk/sitemap-index.xml
